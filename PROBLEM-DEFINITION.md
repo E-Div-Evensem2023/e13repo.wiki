@@ -17,3 +17,7 @@
 |12.|Do you want it to give indication when packets are not there|Yes, it should give indication|Function|
 |13.|What other features you want to add|It should give indication of wrong coin and also after dispensing milk packets|Function|
 |14.|Should the machine be user friendly|Yes, it should be user friendly|Objective|
+<br><br>
+**1.2 Basic Survey and Requirements**<br><br>
+|**Sl No.**|**Observations from Surveys**|**Requirements**|
+|------|--------------------------|-----------|
