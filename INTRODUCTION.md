@@ -5,5 +5,5 @@
 |Sl no.|Name|Contact|Roll No|SRN|Photo|
 |------|----|-------|-------|---|-----|
 |1.|Abubakar Desai|8861246986|501|02FE22BEC002|
-|2.|Spurti Nirwani|7676957466|536|02FE22BEC106|
+|2.|Spurti Nirwani|7676957466|536|02FE22BEC106|<img_src="
 |3.|Aishwarya Patil|8660315069|546|02FE22BCS011|
