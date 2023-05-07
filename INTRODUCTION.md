@@ -5,5 +5,5 @@
 |Sl no.|Name|Contact|Roll No|SRN|Photo|
 |------|----|-------|-------|---|-----|
 |1.|Abubakar Desai|8861246986|501|02FE22BEC002|
-|2.|Spurti Nirwani|7676957466|536|02FE22BEC106|<img_src="
+|2.|Spurti Nirwani|7676957466|536|02FE22BEC106|<img src="https://github.com/E-Div-Evensem2023/e13repo/blob/main/WhatsApp%20Image%202023-05-07%20at%2017.43.46.jpg" height=200 width=300>
 |3.|Aishwarya Patil|8660315069|546|02FE22BCS011|
