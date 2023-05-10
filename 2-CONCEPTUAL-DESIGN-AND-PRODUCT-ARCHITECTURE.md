@@ -25,6 +25,12 @@ Table 1: List of all identified functions
 
 **2.4 Sub System Identification**
 
+Dispensing Unit<br>
+Interface Unit<br>
+Payment Unit<br>
+Casing<br>
+
+
 **2.5 Indication Details**
 
 **2.6 Establishing Mean-Morphological chart**
