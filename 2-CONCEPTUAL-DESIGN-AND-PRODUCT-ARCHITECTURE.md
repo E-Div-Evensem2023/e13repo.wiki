@@ -16,6 +16,7 @@ Table 1: List of all identified functions
 |10|Indications regarding storage|
 
 **2.2 Function tree**
+<img src="
 
 **2.3 Function Clustering**
 
