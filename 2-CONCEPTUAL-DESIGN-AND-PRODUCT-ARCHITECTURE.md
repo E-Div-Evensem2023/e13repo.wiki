@@ -31,7 +31,26 @@ Payment Unit<br>
 Casing<br>
 
 
-**2.5 Indication Details**
+**2.5 Interaction Details**
+
+|Dispensing Unit|Interface Unit|Payment Unit|
+|---------------|--------------|------------|
+|Spatial|||
+|Data|||
+|Material|||
+
+|Interface Unit|Dispensing Unit|Payment Unit|
+|---------------|--------------|------------|
+|Spatial|||
+|Data|||
+|Material|||
+
+|Payment Unit|Interface Unit|Dispensing Unit|
+|---------------|--------------|------------|
+|Spatial|||
+|Data|||
+|Material|||
+
 
 **2.6 Establishing Mean-Morphological chart**
 
