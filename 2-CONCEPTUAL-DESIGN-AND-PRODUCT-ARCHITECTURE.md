@@ -7,18 +7,21 @@ Table 1: List of all identified functions
 |1|Storage of milk|
 |2|Asking for type of milk|
 |3|Asking for quality of milk|
-|4|Mode if payment| 
+|4|Mode of payment| 
 |5|Pick the milk|
 |6|Place the milk|
-|7|Comformation of packaging|
+|7|Comfirmation of packaging|
 |8|Indications of milk dispension|
 |9|Provide bill|
-|10|Indications regarding storage|
+|10|Indications regarding wrong cion insertion|
 
 **2.2 Function tree**
-<img src="
+
+<img src="https://github.com/E-Div-Evensem2023/e13repo/blob/main/function%20tree%20pic.jpg" width=800 height=700>
 
 **2.3 Function Clustering**
+
+
 
 **2.4 Sub System Identification**
 
