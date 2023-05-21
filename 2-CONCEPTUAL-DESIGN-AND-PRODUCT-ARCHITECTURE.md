@@ -53,10 +53,12 @@ Casing<br>
 
 **2.6 Establishing Mean-Morphological chart**
 
+
 **2.7 Concept Generation**
 | Serial No. | Subfunctions             | Means 1     | Means 2      | Means 3          | Means 4            |
 |------------|--------------------------|-------------|--------------|------------------|--------------------|
-| 1          | Input from user          | keypad      | lcd screen   | mode of payment  | card               |
+| 1          | Input from user          | keypad  ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6feddf4e-9113-4b7f-bd77-b66ff1a21476)| lcd screen ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/dd974585-da3d-4b9d-b5f9-d5af7c5acd93)
+  | mode of payment  | card               |
 | 2          | Dispensing mechanism     | motor driven| push button  | gripper drop through | auger           |
 | 3          | Store packets            | hopper      | magazine style | rack and style | rotary drum        |
 | 4          | Transport packets        | conveyor belt | spring loaded | pneumatic tube | vibrating system   |
