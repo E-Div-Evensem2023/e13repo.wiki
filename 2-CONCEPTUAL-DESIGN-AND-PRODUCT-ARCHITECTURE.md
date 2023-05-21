@@ -54,6 +54,14 @@ Casing<br>
 **2.6 Establishing Mean-Morphological chart**
 
 **2.7 Concept Generation**
+| Serial No. | Subfunctions             | Means 1     | Means 2      | Means 3          | Means 4            |
+|------------|--------------------------|-------------|--------------|------------------|--------------------|
+| 1          | Input from user          | keypad      | lcd screen   | mode of payment  | card               |
+| 2          | Dispensing mechanism     | motor driven| push button  | gripper drop through | auger           |
+| 3          | Store packets            | hopper      | magazine style | rack and style | rotary drum        |
+| 4          | Transport packets        | conveyor belt | spring loaded | pneumatic tube | vibrating system   |
+| 5          | Measuring milk quantity  | flow meter  | load cells   | capacity sensor  |                    |
+| 6          |                        |             |              |                  |                    |
 
 2.7.1 Concept-1
 2.7.2 Concept-2
