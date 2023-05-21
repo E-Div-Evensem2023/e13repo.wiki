@@ -33,23 +33,23 @@ Casing<br>
 
 **2.5 Interaction Details**
 
-|Dispensing Unit|Interface Unit|Payment Unit|
-|---------------|--------------|------------|
-|Spatial|||     |     --       |    --      | 
-|Data|||        |    yes       |    --      |
-|Material|||    |    yes       |    yes     |
+|Dispensing Unit|Interface Unit |Payment Unit   |
+|---------------|-------------- |------------   |
+|Spatial|||     |     --        |     --        | 
+|Data|||        |    yes        |    --         |
+|Material|||    |    yes        |    yes        |
 
-|Interface Unit |Dispensing Unit|Payment Unit|
-|---------------|-------------- |------------|
-|Spatial|||     |     --        |    --      |
-|Data|||        |     yes       |    yes     |
-|Material|||    |     yes       |    yes     |
+|Interface Unit |Dispensing Unit|Payment Unit   |
+|---------------|-------------- |-----------   -|
+|Spatial|||     |     --        |    --         |
+|Data|||        |     yes       |    yes        |
+|Material|||    |     yes       |    yes        |
 
-|Payment Unit   |Interface Unit|Dispensing Unit|
-|---------------|--------------|------------   |
-|Spatial|||     |     --       |    --         |
-|Data|||        |     yes      |    --         |
-|Material|||    |     yes      |    yes        |
+|Payment Unit   |Interface Unit |Dispensing Unit|
+|---------------|-------------- |------------   |
+|Spatial|||     |     --        |    --         |
+|Data|||        |     yes       |    --         |
+|Material|||    |     yes       |    yes        |
 
 
 **2.6 Establishing Mean-Morphological chart**
