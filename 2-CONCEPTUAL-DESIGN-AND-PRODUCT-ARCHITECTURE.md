@@ -55,15 +55,15 @@ Casing<br>
 
 
 **2.7 Concept Generation**
-| Serial No. | Subfunctions             | Means 1     | Means 2      | Means 3          | Means 4            |
-|------------|--------------------------|-------------|--------------|------------------|--------------------|
-| 1          | Input from user          | keypad  ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6feddf4e-9113-4b7f-bd77-b66ff1a21476)| lcd screen ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/dd974585-da3d-4b9d-b5f9-d5af7c5acd93)
-  | mode of payment  | card               |
-| 2          | Dispensing mechanism     | motor driven| push button  | gripper drop through | auger           |
-| 3          | Store packets            | hopper      | magazine style | rack and style | rotary drum        |
-| 4          | Transport packets        | conveyor belt | spring loaded | pneumatic tube | vibrating system   |
-| 5          | Measuring milk quantity  | flow meter  | load cells   | capacity sensor  |                    |
-| 6          |                        |             |              |                  |                    |
+| Sl.No | Sub Function                | Mean 1         | Mean 2         | Mean 3           |
+|-------|----------------------------|----------------|----------------|------------------|
+| 1     | Input from user            | Keypad     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/bffd13ea-eef2-4736-86be-f930aaa51a67)| ICD screen    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/f58a33e5-9013-445b-a4bb-798a27461db1)| --  |             
+| 2     | Mode of payment    | Cards      ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/d905a2ea-ccd5-471a-878e-4e4ec14d1d7a)| Coins    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/1d952f2e-bebb-45c2-ab09-88b2287a5708)| Scanner   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6c400014-2dc7-47f3-95c8-dc5b5b18aa87) |
+| 3     | Dispensing mechanism       | --             | Push button     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6ce0f843-de7b-433c-9b4a-0bd51cd1402a)| Gripper     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/e374ed7d-c4b6-4bd5-b9d5-2446c59bb658) |
+| 4     | Store packets       | Hopper    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/3286bb3e-a5be-46b4-a110-5fa0011a9e6c)     | Rack style    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/36dbe4ed-fd34-4084-b087-0aa141046b32)   | Rotary drum      ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/a2be8235-e68b-4381-828e-76a96040ce4a)|
+| 5     | Transport packets          | Conveyor belt    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/e422dd89-c818-4f57-a250-5d12797b4e03)| Spring loaded   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/11eb41bd-fd9d-4c66-a43e-cecf1c46c2d8) | Vibrating system     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/5d13af29-d48b-4947-a9b1-ca0fafa417e2)|
+| 6     | Measuring milk quantity    | Flow meter     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/598164a7-f09b-422c-8d8d-e9c539c7eb6b)| Load cells   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/8f065ddc-11cd-4b1b-b18c-52ec0fe88698)| Capacity sensor   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/7acb13c0-a861-4e0e-943f-29edd3bc7125)|
+
 
 2.7.1 Concept-1
 2.7.2 Concept-2
