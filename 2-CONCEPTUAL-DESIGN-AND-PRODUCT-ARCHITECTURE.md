@@ -54,7 +54,7 @@ Casing<br>
 **2.6 Establishing Mean-Morphological chart**
 
 
-**2.7 Concept Generation**
+
 | Sl.No | Sub Function                | Mean 1         | Mean 2         | Mean 3           |
 |-------|----------------------------|----------------|----------------|------------------|
 | 1     | Input from user            | Keypad     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/bffd13ea-eef2-4736-86be-f930aaa51a67)| ICD screen    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/f58a33e5-9013-445b-a4bb-798a27461db1)| --  |             
