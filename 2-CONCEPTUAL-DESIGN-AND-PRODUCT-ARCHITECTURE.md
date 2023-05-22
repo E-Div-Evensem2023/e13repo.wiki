@@ -64,7 +64,24 @@ Casing<br>
 | 5     | Transport packets          | Conveyor belt    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/e422dd89-c818-4f57-a250-5d12797b4e03)| Spring loaded   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/11eb41bd-fd9d-4c66-a43e-cecf1c46c2d8) | Vibrating system     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/5d13af29-d48b-4947-a9b1-ca0fafa417e2)|
 | 6     | Measuring milk quantity    | Flow meter     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/598164a7-f09b-422c-8d8d-e9c539c7eb6b)| Load cells   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/8f065ddc-11cd-4b1b-b18c-52ec0fe88698)| Capacity sensor   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/7acb13c0-a861-4e0e-943f-29edd3bc7125)|
 
+**2.7 Concept generation**
 
 2.7.1 Concept-1
+
+Design-1 (Aishwarya)
+
+![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/597bedb4-3bb3-4e15-88ef-169f8f5b02b0)
+
+
 2.7.2 Concept-2
+
+Design-2(Abubakar)
+
+![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6abf2e3d-eec9-40bf-abe8-22a3ee9e8fb8)
+
 2.7.3 Concept-3
+
+Design-3(spurti)
+
+![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/97258092-0bb7-4335-a080-f4593b5db3d5)
+
