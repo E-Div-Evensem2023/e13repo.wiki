@@ -1,6 +1,6 @@
 **NEED STATEMENT:**<br>
 **A shop in Belgaum wants to automate the process of milk packet delivery. There are customers who buy regularly a certain packets of milk everyday or at regular intervals. Machine should deliver this automatically and do billing.**<br><br>
-**1.1 Question and Answer**<br>
+## **1.1 Question and Answer**<br>
 |Sl No.|Questions|Answers|Objective/Function/Constraint|
 |------|---------|-------|-----------------------------|
 |1.|Do you want it to be automatic or semiautomatic|automatic|Objective|
@@ -20,7 +20,7 @@
 |15.|Do you want the machine to run on electricity or battery|It should run on electricity|Objective|
 ***
 
-**1.2 Basic Survey and Requirements**<br>
+## **1.2 Basic Survey and Requirements**<br>
 |**Sl No.**|**Observations from Surveys**|**Requirements**|
 |------|--------------------------|-----------|
 |1.|Size of the machine|It should be about 1.5 cubic feet|
@@ -31,7 +31,7 @@
 |6.|Weight of the machine|Upto 3 kgs|
 ***
 
-**1.3 Identifing Client Objectives**<br>
+## **1.3 Identifing Client Objectives**<br>
 |Sl No.|Objectives|
 |------|----------|
 |1.|It should be automatic|
@@ -44,7 +44,7 @@
 Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary.
 ***
 
-**1.4 Identify Constraints**<br>
+## **1.4 Identify Constraints**<br>
 |Sl No.|Constraints|
 |------|-----------|
 |1.|Its size should not exceed 1.5 cubic feet|
@@ -57,7 +57,7 @@ Design an automatic milk vending machine, which is able to dispense the milk pac
 Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 10 packets and dispense maximum of 3 packets at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees.
 ***
 
-**1.5 Establish Functions**<br>
+## **1.5 Establish Functions**<br>
 |Sl No.|Functions|
 |------|---------|
 |1.|Dispense the milk packets|
