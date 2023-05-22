@@ -18,7 +18,7 @@
 |13.|What other features you want to add|It should give indication of wrong coin and also after dispensing milk packets|Function|
 |14.|Should the machine be user friendly|Yes, it should be user friendly|Objective|
 |15.|Do you want the machine to run on electricity or battery|It should run on electricity|Objective|
-
+***
 
 **1.2 Basic Survey and Requirements**<br>
 |**Sl No.**|**Observations from Surveys**|**Requirements**|
@@ -29,7 +29,7 @@
 |4.|Number of packets it can store at a time|Around 10 packets|
 |5.|Number of packets it can deliver at one time|Maximum 3 packets|
 |6.|Weight of the machine|Upto 3 kgs|
-
+***
 
 **1.3 Identifing Client Objectives**<br>
 |Sl No.|Objectives|
@@ -42,6 +42,7 @@
 
 **Problem Definition Version 1.1:**<br>
 Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary.
+***
 
 **1.4 Identify Constraints**<br>
 |Sl No.|Constraints|
@@ -54,6 +55,7 @@ Design an automatic milk vending machine, which is able to dispense the milk pac
 
 **Problem Definition Version 1.2:**<br>
 Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 10 packets and dispense maximum of 3 packets at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees.
+***
 
 **1.5 Establish Functions**<br>
 |Sl No.|Functions|
