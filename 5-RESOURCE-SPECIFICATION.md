@@ -9,11 +9,28 @@
 
 ## Motor And Adapter Selection:
 
-Assumption:
+Conveyor belt:
 
-Conveyor belt mass = 50g = 0.05kg
+length = 30cm
 
-Density of PVC = 1.38g/cm^3
+breadth = 3cm
+
+height = 0.5cm
+
+Volume = l * b * h
+
+       = 30 * 3 * 0.5
+
+       = 45cm^3
+
+Mass = Volume * Density of Rubber
+
+     = 45 * 1.1g/cm^3
+
+     = 49.5g = 50g(approx.)
+
+     = 0.05kg
+
 
 Cylindrical Shaft:
 
@@ -35,37 +52,37 @@ mass = volume * density of PVC
 
      =0.312kg
 
-one milk packet weight = 20g
+one milk packet weight = 100g
 
 
-4 milk packets weight = 4 * 20 
-                      = 80g
-                       = 0.08kg
+4 milk packets weight = 4 * 100 
+                      = 400g
+                       = 0.4kg
 
 Total mass = Mass of belt + Mass of shafts + Mass of milk packets
 
-           = 0.05kg + 0.312kg + 0.08kg
+           = 0.05kg + 0.312kg + 0.4kg
 
-           = 0.442kg
+           = 0.762kg
 
 Force = Coefficient of friction * Total mass
 
-      = 0.3 * 0.442kg
+      = 0.3 * 0.762kg
 
-      = 0.132 N
+      = 0.228 N
 
 Torque = Force * distance
 
        = F * r * 1.5   [FOS = 1.5]
 
-       = 0.132 * 0.03 * 1.5
+       = 0.228 * 0.03 * 1.5
 
-       = 0.00594 N-m
-       = 5.94 * 10^-3 N-m
+       = 10287 * 10^-6 N-m
+       = 10.287 * 10^-3 N-m
 
-       =5.94 * 10^-3/0.0981
+       =10.287 * 10^-3/0.0981
 
-       =60.55 * 10^-3 kg-cm
+       =104.86 * 10^-3 kg-cm
 
 
 ## Power Calculations:
