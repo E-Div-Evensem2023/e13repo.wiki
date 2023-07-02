@@ -110,7 +110,7 @@ P = V * I
 
   =5.4 W.
 
-We decided to use DC Motor of 10rpm.
+We decided to use DC Motor of 30rpm.
 
 We decided to use 12V 2A adapter for DC Motor, and 5V 1A adapter for arduino and IR sensor.
 
