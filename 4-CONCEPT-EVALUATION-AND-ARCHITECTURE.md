@@ -17,9 +17,10 @@
 |Portability|     7	|Datum	| +	   |    -	|
 |Asethetic| 8	|Datum	|   ++	   |   -	|
 |Cost|	  6    | Datum | 0	   |     0	|
-|Score (+)|	| 0      |    24	   |    17	|
+|Score (+)|	| 0      |    41	   |    17	|
 |Score (-)|	|0  |    8	   |     15	|
-Total		      |        |  0    |  16	   |2    |
+Total		      |        |  0    |  33	   |2    |
 ***
 ## **3.3 Selected concept**
-![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/3031f1bf-8021-4257-97bc-49a35d1f97e6)
+![WhatsApp Image 2023-07-02 at 19 12 32](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/6e5c8f59-28e4-436d-82f7-45db40947c0f)
+
