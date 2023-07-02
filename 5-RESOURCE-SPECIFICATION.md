@@ -67,22 +67,22 @@ Total mass = Mass of belt + Mass of shafts + Mass of milk packets
 
 Force = Coefficient of friction * Total mass
 
-      = 0.3 * 0.762kg
+      = 0.8 * 0.762kg
 
-      = 0.228 N
+      = 0.6096 N
 
 Torque = Force * distance
 
        = F * r * 1.5   [FOS = 1.5]
 
-       = 0.228 * 0.03 * 1.5
+       = 0.6096 * 0.03 * 1.5
 
-       = 10287 * 10^-6 N-m
-       = 10.287 * 10^-3 N-m
+       = 27432 * 10^-6 N-m
+       = 27.432 * 10^-3 N-m
 
-       =10.287 * 10^-3/0.0981
+       = 27.432 * 10^-3/0.0981
 
-       =104.86 * 10^-3 kg-cm
+       = 279.63 * 10^-3 kg-cm
 
 
 ## Power Calculations:
