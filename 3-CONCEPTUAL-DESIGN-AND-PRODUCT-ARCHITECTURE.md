@@ -59,7 +59,7 @@ Casing<br>
 
 
 
-| Sl.No | Sub Function                | Mean 1         | Mean 2         | Mean 3           |
+| Sl.No | Sub Function                | Means 1         | Means 2         | Means 3           |
 |-------|----------------------------|----------------|----------------|------------------|
 | 1     | Input from user            | Keypad     ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/bffd13ea-eef2-4736-86be-f930aaa51a67)| ICD screen    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/f58a33e5-9013-445b-a4bb-798a27461db1)|   --  |             
 | 2     | Mode of payment    | Cards      ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/d905a2ea-ccd5-471a-878e-4e4ec14d1d7a)| Coins    ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/1d952f2e-bebb-45c2-ab09-88b2287a5708)| Scanner   ![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/6c400014-2dc7-47f3-95c8-dc5b5b18aa87) |
@@ -74,7 +74,8 @@ Casing<br>
 
 Design-1 (Aishwarya)
 
-![image]()
+![WhatsApp Image 2023-07-02 at 19 12 32](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/74abcf5f-1cdd-497f-805e-dafd2f9ddc0e)
+
 
 
 ### 2.7.2 Concept-2
