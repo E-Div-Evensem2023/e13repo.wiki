@@ -70,4 +70,26 @@ Torque = Force * distance
 
 ## Power Calculations:
 
+|5V|Quantity|Current|Total Current|
+|--|--------|-------|-------------|
+|Arduino mega 2560|1|400mA|400*1.5=600mA=0.6A|
+|IR Sensor|1|20mA|20*1.5=30mA=0.03A|
+
+Total Current = 0.6 +0.03 = 0.63A
+
+P = V * I
+
+  = 5 * 0.63
+
+  = 3.15 W.
+
+|12V|Quantity|Current|Total Current|
+|---|--------|-------|-------------|
+|DC Motor|1|300mA|300*1.5=450mA=0.45A|
+
+P = V * I
+
+  = 12 * 0.45
+
+  =5.4 W.
 
