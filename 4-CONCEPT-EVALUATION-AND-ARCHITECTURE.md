@@ -13,7 +13,7 @@
 |Design Objectives    |weighs  | Spurti |Aishwarya |Abubakar|
 |-----------------  |--------|--------|---------|-----------|
 |Safety|    8    |Datum	|   -	   |    +	|
-|Ease of use|  9	|Datum	|  +	   |     +	|
+|Ease of use|  9	|Datum	|  ++	   |     +	|
 |Portability|     7	|Datum	| +	   |    -	|
 |Asethetic| 8	|Datum	|   ++	   |   -	|
 |Cost|	  6    | Datum | 0	   |     0	|
