@@ -4,16 +4,14 @@ Table 1: List of all identified functions
 
 |SlNo|Functions|
 |----|---------|
-|1|Storage of milk|
+|1|Storage of milk packets|
 |2|Asking for type of milk|
-|3|Asking for quality of milk|
+|3|Asking for quantity of milk|
 |4|Mode of payment| 
-|5|Pick the milk|
-|6|Place the milk|
-|7|Comfirmation of packaging|
-|8|Indications of milk dispension|
-|9|Provide bill|
-|10|Indications regarding wrong cion insertion|
+|5|Place the milk|
+|6|Indications of milk dispension|
+|7|Provide bill|
+|8|Indications regarding wrong coin insertion|
 
 ## **2.2 Function tree**
 
@@ -39,19 +37,19 @@ Casing<br>
 
 ## **2.5 Interaction Details**
 
-|Dispensing Unit|Interface Unit |Payment Unit   |
+|Dispensing Unit|Interface Unit |Payment Unit|
 |------------|-------------- |------------   |
 |Spatial     |     --        |     --        | 
 |Data        |    yes        |     --        |
 |Material    |    yes        |    yes        |
 
-|Interface Unit |Dispensing Unit|Payment Unit   |
+|Interface Unit |Dispensing Unit|Payment Unit|
 |------------|-------------- |---------------|
 |Spatial|    |     --        |    --         |
 |Data|       |     yes       |    yes        |
 |Material    |     yes       |    yes        |
 
-|Payment Unit   |Interface Unit |Dispensing Unit|
+|Payment Uni |Interface Unit|Dispensing Unit|
 |------------|-------------- |------------   |
 |Spatial     |     --        |    --         |
 |Data        |     yes       |    --         |
@@ -76,7 +74,7 @@ Casing<br>
 
 Design-1 (Aishwarya)
 
-![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/597bedb4-3bb3-4e15-88ef-169f8f5b02b0)
+![image]()
 
 
 ### 2.7.2 Concept-2
