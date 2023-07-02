@@ -1,4 +1,4 @@
-## List of componants
+## List of components:
 |SL No.| Quantity |Name| Image |
 |------------|---------|--------|----------------|
 |  1| 1| Arduino|![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/5d2b13dd-17e4-418e-82f2-7c8827ce2073)|
