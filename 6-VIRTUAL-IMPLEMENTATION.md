@@ -1,5 +1,6 @@
 ## Circuit diagram
-![Screenshot 2023-07-02 114907](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/133ae5e3-bf28-402a-b9ef-f6eb2a4fa549)
+![Screenshot 2023-07-03 082933](https://github.com/E-Div-Evensem2023/e13repo/assets/132042724/5d9fc9b0-2c40-4aba-b946-3966bcd09783)
+
 
 ## FRONT VIEW:
 ![WhatsApp Image 2023-07-02 at 23 55 27](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/a2c68f27-5fca-4dd2-8542-85a00d386d93)
