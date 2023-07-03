@@ -69,20 +69,15 @@ Force = Coefficient of friction * Total mass
 
       = 0.8 * 0.762kg
 
-      = 0.6096 N
+      = 0.6096 kg
 
 Torque = Force * distance
 
        = F * r * 1.5   [FOS = 1.5]
 
-       = 0.6096 * 0.03 * 1.5
+       = 0.6096 * 3 * 1.5
 
-       = 27432 * 10^-6 N-m
-       = 27.432 * 10^-3 N-m
-
-       = 27.432 * 10^-3/0.0981
-
-       = 279.63 * 10^-3 kg-cm
+       = 2.7432 kg-cm
 
 
 ## Power Calculations:
@@ -110,7 +105,7 @@ P = V * I
 
   =5.4 W.
 
-We decided to use DC Motor of 30rpm.
+We decided to use DC Motor of 60rpm.
 
 We decided to use 12V 2A adapter for DC Motor, and 5V 1A adapter for arduino and IR sensor.
 
