@@ -5,7 +5,7 @@
 |2|1|DC Motor|![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/08d1ed36-9dfb-414c-b24f-3d290aa73037)|
 |3|1|Conveyor belt|![con](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/38d5af3b-d6c9-4b33-a482-03a8ff45d2a8)|
 |4|1|IR sensor|![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/da4408a4-530a-46f9-aff5-a2dc53ba293b)|
-|5|1|Linkages|![5636bc76-4fe9-40d9-abfe-d4c25db3628e](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/dcf73587-f76c-410a-8552-b58ce766c87b)|
+|5|4|Linkages|![5636bc76-4fe9-40d9-abfe-d4c25db3628e](https://github.com/E-Div-Evensem2023/e13repo/assets/131452081/dcf73587-f76c-410a-8552-b58ce766c87b)|
 |6|1|LED|![image](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/ad4739c6-47b8-49fa-af71-a5a34abdc76e)|
 
 
