@@ -49,7 +49,7 @@ Casing<br>
 |Data|       |     yes       |    yes        |
 |Material    |     yes       |    yes        |
 
-|Payment Uni |Interface Unit|Dispensing Unit|
+|Payment Unit |Interface Unit|Dispensing Unit|
 |------------|-------------- |------------   |
 |Spatial     |     --        |    --         |
 |Data        |     yes       |    --         |
