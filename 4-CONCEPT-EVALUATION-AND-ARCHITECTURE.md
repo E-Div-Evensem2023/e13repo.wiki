@@ -12,14 +12,14 @@
 ## **3.2 Pugh chart**
 |Design Objectives    |weighs  | Spurti |Aishwarya |Abubakar|
 |-----------------  |--------|--------|---------|-----------|
-|Safety|    8    |Datum	|   -	   |    +	|
-|Ease of use|  9	|Datum	|  ++	   |     +	|
-|Portability|     7	|Datum	| ++	   |    -	|
-|Aesthetic| 8	|Datum	|   ++	   |   -	|
-|Cost|	  6    | Datum | 0	   |     -	|
-|Score (+)|	| 0      |    48	   |    17	|
-|Score (-)|	|0  |    8   |     21	|
-Total		      |        |  0    |  41   |-4   |
+|Safety|    8    |Datum	|   0	   |    +	|
+|Ease of use|  9	|Datum	|  ++	   |     -	|
+|Portability|     7	|Datum	| +	   |    -	|
+|Aesthetic| 8	|Datum	|   ++	   |   +	|
+|Cost|	  6    | Datum | -	   |     -	|
+|Score (+)|	| 0      |    41	   |    16	|
+|Score (-)|	|0  |    6  |     22	|
+Total		      |        |  0    |  35   |-6  |
 ***
 ## **3.3 Selected concept**
 ![WhatsApp Image 2023-07-02 at 19 12 32](https://github.com/E-Div-Evensem2023/e13repo/assets/131450623/6e5c8f59-28e4-436d-82f7-45db40947c0f)
