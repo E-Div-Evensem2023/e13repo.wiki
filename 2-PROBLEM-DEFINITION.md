@@ -10,14 +10,13 @@
 |5.|What is your budget|It should not exceed 3500 rupees|Constraint|
 |6.|What should be mode of payment|Coin insertion|Function|
 |7.|How many packets it should  deliver at one time|about 1 packet|Constraint|
-|8.|What all inputs you want it to take from user|It should ask for type and number of milk packets|Function|
-|9.|What should be the weight of the machine|Upto 3kgs|Constraint| 
-|10.|Do you want it to do billing|Yes, it should also do billing|Function|
-|11.|Do you want to add feature of spillage detection|Yes, it should do spillage detection|Function|
-|12.|Do you want it to give indication when packets are not there|Yes, it should give indication|Function|
-|13.|What other features you want to add|It should give indication of wrong coin and also after dispensing milk packets|Function|
-|14.|Should the machine be user friendly|Yes, it should be user friendly|Objective|
-|15.|Do you want the machine to run on electricity or battery|It should run on electricity|Objective|
+|8.|What should be the weight of the machine|Upto 3kgs|Constraint| 
+|9.|Do you want it to do billing|Yes, it should also do billing|Function|
+|10.|In how many days would you expect the product to be ready|Around 20 days|
+|11.Do you want it to give any kind of indication|Yes, it should give indication after dispensing milk packets|
+|12.|What other features you want to add|It can also give the number of milk packets dispensed at the end of the day|Function|
+|13.|Should the machine be user friendly|Yes, it should be user friendly|Objective|
+|14.|Do you want the machine to run on electricity or battery|It should run on electricity|Objective|
 ***
 
 ## **1.2 Basic Survey and Requirements**<br>
