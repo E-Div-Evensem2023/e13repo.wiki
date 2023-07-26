@@ -51,9 +51,10 @@ Design an automatic milk vending machine, which is able to dispense the milk pac
 |3.|The cost of this machine should not exceed 3500 rupees|
 |4.|It should be able to dispense about maximum 1 packet at one time|
 |5.|It should not weigh more than 3kgs|
+|6.|It should be ready in 20 days|
 
 **Problem Definition Version 1.2:**<br>
-Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 5 packets and dispense 1 packet at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees.
+Design an automatic milk vending machine, which is able to dispense the milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 5 packets and dispense 1 packet at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees and should be prepared in around 20 days time.
 ***
 
 ## **1.5 Establish Functions**<br>
@@ -61,11 +62,9 @@ Design an automatic milk vending machine, which is able to dispense the milk pac
 |------|---------|
 |1.|Dispense the milk packets|
 |2.|Mode of payment is coin insertion|
-|3.|Take inputs from user like type and number of milk packets|
-|4.|It should do billing|
-|5.|Spillage Detection|
-|6.|Indication when milk packets gets over from storey|
-|7.|It should give indication on wrong coin insertion and also after dispensing milk packets|
+|3.|It should do billing|
+|4.|It should give the count of number of milk packets dispensed at the end of the day|
+|5.|It should give indication after dispensing milk packets|
 
 **Problem Definition Version 1.3:**<br>
-Design an automatic milk vending machine, which is able to dispense milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 5 packets and dispense 1 packet at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees. It should be able to take payment in form of coins and should give indication on insertion of wrong coin. It should take inputs from the user regarding the type and quantity of milk. It should provide bill after dispensing packets. It should also check for any kind of spillage. And finally it should be able to give indication at step of the process with a beep sound or light.
+Design an automatic milk vending machine, which is able to dispense milk packets in hygienic and user friendly manner. It should run on electricity and should be stationary. Its size should not exceed 1.5 cubic feet. It should be able to store around 5 packets and dispense 1 packet at one time. It should weigh upto 3kgs and making of this machine should not cost more than 3500 rupees and should be prepared in 20 days. It should be able to take payment in form of coins. It should provide bill after dispensing packets. It should also be able to give the count of number of milk packets dispensed at the end of the day. And finally it should be able to give indication after the completion of the process with a beep sound or light.
